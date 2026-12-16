@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Mitku Zerefaw, B.Sc. in Information Systems student at the University of Gondar (UoG), Ethiopia." />
+  <title>Mitku Zerefaw | Information Systems Portfolio — University of Gondar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Mitku Zerefaw Home">
+        <span class="brand-badge">MZ</span>
+        <span class="brand-name">Mitku Zerefaw</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light theme" title="Toggle theme">
+        <span id="themeIcon">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">University of Gondar • Information Systems</div>
+          <h1>Mitku Zerefaw</h1>
+          <p class="hero-role">Information Systems Student &amp; Aspiring Web &amp; Systems Developer</p>
+          <p class="hero-desc">
+            Building structured, accessible web interfaces and practical information system solutions while studying at the University of Gondar in Ethiopia.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Student Profile Summary">
+          <div class="avatar">MZ</div>
+          <h2>Mitku Zerefaw</h2>
+          <p>B.Sc. Information Systems • Gondar, Ethiopia</p>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div class="stat-val">UoG</div>
+              <div class="stat-label">University of Gondar</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">2</div>
+              <div class="stat-label">Verified Certificates</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Profile</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+
+        <div class="about-edu-grid">
+          <div class="card">
+            <p class="about-text">
+              I am an Information Systems student at the University of Gondar focused on front-end web development, databases, and structured system design. I enjoy turning academic concepts into clean, practical digital tools.
+            </p>
+          </div>
+
+          <div class="card edu-card">
+            <span class="edu-badge">Current Education</span>
+            <h3>B.Sc. in Information Systems</h3>
+            <p class="edu-school">University of Gondar (UoG)</p>
+            <p class="edu-meta">Gondar, Ethiopia • Undergraduate Student</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Current student proficiency across core web, programming, database, and systems topics.</p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Academic &amp; Starter Projects</h2>
+          <p class="section-subtitle">Filter projects by category or inspect details in a modal.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="systems">Systems &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Select "View Certificate" to open the full-size certificate image.</p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card">
+            <div>
+              <div class="cert-issuer">Udacity</div>
+              <h3>Programming Fundamentals</h3>
+              <p class="cert-meta">Signed by Kai Roemmelt • Verified Credential</p>
+              <p class="cert-desc">Foundational training in structured logic, problem decomposition, and core programming principles.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-primary btn-sm" onclick="openCertificateModal('udacity')">View Certificate</button>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div>
+              <div class="cert-issuer">The Udara Project</div>
+              <h3>Virtual AI Class</h3>
+              <p class="cert-meta">ID: cmrivopn10e0r1417pywz7gbm</p>
+              <p class="cert-desc">Completion of virtual artificial intelligence coursework covering core AI concepts and modern workflows.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-primary btn-sm" onclick="openCertificateModal('udara')">View Certificate</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Reach out via email, Telegram, or the message form below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels">
+            <div class="channel-box">
+              <div class="channel-label">Email</div>
+              <div class="channel-value">mitkuzerefaw@gmail.com</div>
+              <div class="channel-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">Copy Email</button>
+                <a href="mailto:mitkuzerefaw@gmail.com" class="btn btn-primary btn-sm">Send Email</a>
+              </div>
+            </div>
+
+            <div class="channel-box">
+              <div class="channel-label">Telegram</div>
+              <div class="channel-value">@mitku18</div>
+              <div class="channel-actions">
+                <a href="https://t.me/mitku18" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open Telegram</a>
+              </div>
+            </div>
+
+            <div class="channel-box">
+              <div class="channel-label">Location</div>
+              <div class="channel-value">University of Gondar, Gondar, Ethiopia</div>
+            </div>
+          </div>
+
+          <form class="card" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" class="form-control" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" class="form-control" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" class="form-control" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Mitku Zerefaw • Information Systems, University of Gondar</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="projectModalTitle">Project Title</h3>
+        <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close project modal">&times;</button>
+      </div>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="certModalTitle">Certificate</h3>
+        <button type="button" class="modal-close" id="closeCertModal" aria-label="Close certificate modal">&times;</button>
+      </div>
+      <div class="cert-lightbox-body" id="certModalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
